@@ -1,0 +1,66 @@
+{
+  "cesp_version": "1.0",
+  "name": "protoss",
+  "display_name": "Protoss (StarCraft)",
+  "version": "1.0.0",
+  "description": "StarCraft Protoss voice lines and sound effects — en taro Adun!",
+  "author": {
+    "name": "Cody Born",
+    "github": "codyborn"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "tags": ["gaming", "starcraft", "blizzard", "protoss", "sci-fi"],
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/probe_notify.mp3", "label": "Probe notifying", "sha256": "92c5c27c515995d98eb1ad0f99c77bfe8381c969e01b6cac3a2391891c095aed" }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        { "file": "sounds/protoss_probe.mp3", "label": "Probe activated", "sha256": "b124e39bf69a032c41d7ff286c1227f299377e2153c398da9afc15eae605e938" },
+        { "file": "sounds/protoss_shuttle.mp3", "label": "Shuttle notification", "sha256": "4976621e395834ba9ea676de919541fe7e4561a7daca809b53145daf3e7a6fa1" },
+        { "file": "sounds/protoss_templar.mp3", "label": "It shall be done", "sha256": "d6ef527b6321fd453a2d93ffc525149fb1bca5d46bd40ee4963ac81da115447d" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/protoss_research.mp3", "label": "Research complete", "sha256": "a4cecf737bc7a2c081be9b11585e6bcd6f217423cdd22d49541990eb30097b60" },
+        { "file": "sounds/protoss_carrier.mp3", "label": "Carrier has arrived", "sha256": "451814fc1a4b73b70114cf5e453b0ed55cdbd8dc0d94e0a041ef944072416f3a" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/protoss_under_attack.mp3", "label": "Your base is under attack!", "sha256": "6684aaf6c6b8755c5af30cb99a786bcff3e8b8922361d88f50ab3602bf81c117" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/protoss_probe.mp3", "label": "Probe activated", "sha256": "b124e39bf69a032c41d7ff286c1227f299377e2153c398da9afc15eae605e938" }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        { "file": "sounds/protoss_pylons.mp3", "label": "You must construct additional pylons!", "sha256": "751629ced959d7ed0f5232e712ba93b50c7dbcac416e85e9464908fbc0c8e2f9" },
+        { "file": "sounds/protoss_minerals.mp3", "label": "You require more minerals", "sha256": "d047fdec077d2756f97faa22758e0ec9a511912c9a16b6349dd753a3e9750424" },
+        { "file": "sounds/protoss_vespane.mp3", "label": "You require more vespene gas", "sha256": "8d3d745a6a3ebc580c7a09f356067a082ca0d10a5959f0b3e9c408be50d0b6b8" }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        { "file": "sounds/protoss_vespane.mp3", "label": "You require more vespene gas", "sha256": "8d3d745a6a3ebc580c7a09f356067a082ca0d10a5959f0b3e9c408be50d0b6b8" },
+        { "file": "sounds/protoss_pylons.mp3", "label": "You must construct additional pylons!", "sha256": "751629ced959d7ed0f5232e712ba93b50c7dbcac416e85e9464908fbc0c8e2f9" }
+      ]
+    }
+  },
+  "category_aliases": {
+    "greeting": "session.start",
+    "acknowledge": "task.acknowledge",
+    "complete": "task.complete",
+    "error": "task.error",
+    "permission": "input.required",
+    "resource_limit": "resource.limit",
+    "annoyed": "user.spam"
+  }
+}
